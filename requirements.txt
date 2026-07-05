@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-chroma
+langchain-huggingface
+langchain-community
+chromadb
+sentence-transformers
+google-generativeai
+pypdf
+ pip
